@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto,
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  @apply rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-900 p-4 shadow-sm;
+}
+
+.chart-title {
+  @apply text-base font-semibold text-neutral-900 dark:text-neutral-100;
+}
+
+.chart-hint {
+  @apply text-xs text-neutral-500 dark:text-neutral-400 mt-0.5;
+}
